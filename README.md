@@ -107,7 +107,7 @@ Caso técnico de analista de datos para un BPO: procesar datos transaccionales c
 
 <div align="center">
 
-<a href="https://github.com/Olman-dep/AngularInventory">
+<a href="https://github.com/Olman-dep/Lector_de_Facturas.git">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=Olman-dep&repo=AngularInventory&theme=tokyonight&hide_border=true&bg_color=0b0d2a" alt="AngularInventory"/>
 </a>
 
